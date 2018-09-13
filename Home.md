@@ -1,15 +1,18 @@
 # QC MG Flatfield Module
-## Abstract
+
+## Summary
 This module analyses MG images of the 4.5 cm thick calibration phantom. Analysis comprises uniformity using 5 different ROIs, artifacts, and the SNR as defined for Hologic machines.
 
 ## Status
 Released.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
