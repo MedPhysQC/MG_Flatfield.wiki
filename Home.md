@@ -22,6 +22,21 @@ None
 ## Acquisition protocol
 Use the standard (weekly) calibration protocol.
 
+Specific for Hologic Selenia Dimensions systems:   
+these machines produce 4 series:
+- Flat Field Tomo, Filter ALUMINUM, zoom 1,37x
+- Flat Field Tomo, Filter ALUMINUM, zoom 0,14x
+- Flat Field Conv, Filter RHODIUM, zoom 0,14x
+- Flat Field Conv, Filter SILVER, zoom 0,14x   
+
+This module currently ignores the (large) tomo series; so no need to send them to the WAD-QC server. These series can be filtered out at the modality as follows:
+   * log in as "service"
+   * System Tools > AWS > Connectivity > List installed devices
+   * Select WAD-QC dicom node and go to "Advanced Dicom Storage" (FIXME: needs checking)
+   * In the output mode settings make sure "selected support dicom types" is reduced to either (depending on software version):
+      * Raw Conventional, Processed Conventional, Raw Projection, Processed Projection
+      * 2D (For Processing), 2D (For Presentation), Generated 2D Raw (SCO)
+
 ## Selector
 
 ### input data
