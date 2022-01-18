@@ -49,7 +49,7 @@ The config describes 3 different actions for the module:
 
 * **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
 * **header_series** Extracts several tags from the analysed dicom file, that can be used to validate if the correct acquisition protocol has been used. The parameter "info" can be adjusted if more header information is needed.
-* **qc_series** The actual image analysis. The parameter "art_borderpx_lrtb" can be used to exclude lines of pixels from the artifact analysis.
+* **qc_series** The actual image analysis. The parameter "art_borderpx_lrtb" can be used to exclude lines of pixels from the artifact analysis. The parameter "dc_offset" is used for Hologic systems where the detector values have a certain offset.
 
 ### meta
 
